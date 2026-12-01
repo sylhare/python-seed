@@ -1,4 +1,4 @@
-FROM python:3.14-alpine
+FROM python:3.15-alpine
 
 # Bring in the uv binary from its official image.
 COPY --from=ghcr.io/astral-sh/uv:latest /uv /bin/uv
